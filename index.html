@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Anotações</title>
+</head>
+
+<body>
+    <main>
+        <h1 class="titulo">Lista de Anotações</h1>
+
+        <form onsubmit="adicionarAnotacao(); return false;">
+            <div class="linha-form">
+                <label for="input-titulo" class="titulo-anotacao">Título da anotação:</label>
+                <input type="text" name="titulo-anotacao" id="input-titulo" class="input-anotacao">
+            </div>
+
+            <div class="linha-form">
+                <label for="input-anotacao" class="label-anotacao">Descrição da anotação:</label>
+                <input type="text" name="nova-anotacao" id="input-anotacao" class="input-anotacao">
+            </div>
+
+            <div class="controles">
+                <button type="submit" class="botaoSubmit">Adicionar Anotação</button>
+            </div>
+        </form>
+
+        <div class="div-anotacoes" id="div-anotacoes">
+            <ul class="lista-anotacoes" id="lista"></ul>
+        </div>
+    </main>
+
+    <p class="autoria">Criado por <a target="_blank" href="https://github.com/valdirneto34">Valdir Neto</a> &copy; 2026
+    </p>
+</body>
+
+</html>
